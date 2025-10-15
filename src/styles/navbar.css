@@ -1,0 +1,24 @@
+/* src/styles/navbar.css */
+.navbar-glass {
+  --bg-alpha: 0.08;
+  background: rgba(8, 8, 8, var(--bg-alpha));
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+.navbar-glass .nav-link,
+.navbar-glass .navbar-brand { color: #fff; }
+.navbar-glass .nav-link:hover { color: #d0d0d0; }
+.navbar-glass .dropdown-menu {
+  background: rgba(20,20,20,0.9);
+  border: 1px solid rgba(255,255,255,0.08);
+}
+.navbar-glass .dropdown-item { color: #eaeaea; }
+.navbar-glass .dropdown-item:hover { background: rgba(255,255,255,0.06); }
+
+@media (prefers-reduced-transparency: reduce) {
+  .navbar-glass { backdrop-filter: none; background: #111; }
+}
+
+/* evita solaparse con navbar fixed */
+body { padding-top: 64px; } /* ajusta a la altura real del navbar */
